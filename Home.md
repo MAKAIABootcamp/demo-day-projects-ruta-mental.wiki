@@ -1,1 +1,3 @@
 # Bienvenidos a Ruta Mental
+Ruta Mental es un proyecto que consiste en una página web, cuyo objetivo es mantener al ciudadano informado respecto a los recursos disponibles gratuitos para el cuidado de la salud mental. Incluye líneas de atención psicológica y lugares a los cuales puede ir para recibir acompañamiento información de acorde a su ubicación. También, información relacionada a la situación problemática del usuario, y ejercicios para aprender a gestionar las emociones y mejorar habilidades psicológicas.
+![logoImage](https://user-images.githubusercontent.com/114208453/206937025-5fee2f84-8795-4ffd-8201-21d3609e7c77.png)
