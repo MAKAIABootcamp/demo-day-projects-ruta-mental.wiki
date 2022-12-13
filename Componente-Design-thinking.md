@@ -14,5 +14,5 @@ Guiándonos a partir de los 5 por qué y el problema identificado, consideramos 
 La consecuencia es:
 - Desconocimiento respecto a los recursos y acompañamientos disponibles y gratuitos para atender crisis en salud mental según la necesidad de la persona.
 
-## [Prototipo de Media Fidelidad](https://www.canva.com/design/DAFTFP8LuMo/oRXBil0LDmh0G5sSHpHqsQ/view?utm_content=DAFTFP8LuMo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+## [Prototipo de Baja Fidelidad](https://www.canva.com/design/DAFTFP8LuMo/oRXBil0LDmh0G5sSHpHqsQ/view?utm_content=DAFTFP8LuMo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 El primer prototipo visual, en el cual se discutió la estructura deseada y funcionalidades principales del proyecto.
