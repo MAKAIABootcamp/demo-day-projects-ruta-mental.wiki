@@ -7,8 +7,9 @@ Esta aplicación está construida con:
 - React-scroll
 - Firebase
 - Firestore
-- Sweetalert2
 - Sass
+- Google Geolocation API
+- Google Geocoding API
 
 ## Características
 ### Formulario para información personalizada
